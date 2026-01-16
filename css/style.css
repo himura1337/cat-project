@@ -1,0 +1,95 @@
+/* Загальні налаштування (як у прикладі [cite: 152]) */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFF8E1; /* Світло-бежевий фон */
+    color: #4E342E; /* Темно-коричневий текст */
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Шапка */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #FF8F00; /* Помаранчевий */
+    color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Основний макет: флекс для картинки і тексту */
+.layout {
+    display: flex;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 40px auto;
+    align-items: flex-start;
+    padding: 0 20px;
+}
+
+/* Картинка */
+.image-block img {
+    width: 400px; /* Фіксована ширина як у прикладі [cite: 181] */
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Картка з контентом */
+.card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    flex: 1;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.text {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Таблиця */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFF3E0; /* Дуже світлий помаранчевий */
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #FFCC80;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #FFB74D; /* Світло-помаранчевий заголовок */
+    color: #fff;
+}
+
+/* Підвал */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #3E2723; /* Темний шоколад */
+    color: #fff;
+    margin-top: auto;
+}
+
+/* Адаптивність для телефонів (додатковий бонус) */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+        align-items: center;
+    }
+    .image-block img {
+        width: 100%;
+    }
+}
